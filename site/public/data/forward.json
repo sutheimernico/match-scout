@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-04T08:57:23.282946+00:00",
+  "generated_at": "2026-12-04T23:20:51.110818+00:00",
   "state": "settled",
   "since": "2026-09-20",
   "start_bankroll": 1000.0,
   "bets": {
-    "n_bets": 525,
-    "total_staked": 5250.0,
-    "profit": -388.80000000000007,
-    "yield": -0.07405714285714288,
+    "n_bets": 528,
+    "total_staked": 5280.0,
+    "profit": -361.8,
+    "yield": -0.06852272727272728,
     "yield_ci": [
-      -0.1959914285714286,
-      0.052709523809523574
+      -0.19613731060606057,
+      0.06073153409090902
     ],
-    "final_bankroll": 611.2000000000003,
+    "final_bankroll": 638.2000000000003,
     "max_drawdown": -0.5164646464646464,
-    "clv_mean": -0.05749077343661949,
-    "clv_beat_rate": 0.21333333333333335,
-    "n_with_clv": 525,
-    "n_won": 193,
-    "n_pending": 3,
+    "clv_mean": -0.05680177056924209,
+    "clv_beat_rate": 0.2159090909090909,
+    "n_with_clv": 528,
+    "n_won": 195,
+    "n_pending": 64,
     "n_void": 2,
     "n_no_odds": 0,
     "clv_books": {
-      "Avg": 525
+      "Avg": 528
     },
-    "verdict": "Yield 95% CI [-0.196, 0.053] straddles 0 \u2014 no evidence of an edge (the expected honest finding).",
+    "verdict": "Yield 95% CI [-0.196, 0.061] straddles 0 \u2014 no evidence of an edge (the expected honest finding).",
     "curve": [
       {
         "date": "2026-09-20",
@@ -2125,20 +2125,32 @@
       {
         "date": "2026-12-02",
         "profit": -388.8
+      },
+      {
+        "date": "2026-12-03",
+        "profit": -398.8
+      },
+      {
+        "date": "2026-12-03",
+        "profit": -372.8
+      },
+      {
+        "date": "2026-12-03",
+        "profit": -361.8
       }
     ]
   },
   "calibration": {
-    "n": 350,
-    "brier_model": 0.5702597692441626,
-    "brier_market": 0.544085712719945,
-    "brier_diff": 0.02617405652421754,
+    "n": 351,
+    "brier_model": 0.5705992274645019,
+    "brier_market": 0.5450729113606213,
+    "brier_diff": 0.025526316103880595,
     "brier_diff_ci": [
-      0.01052558891522944,
-      0.042152576659558454
+      0.009135118318347867,
+      0.041821606715508296
     ],
-    "hit_rate_model": 0.5657142857142857,
-    "hit_rate_market": 0.5942857142857143,
+    "hit_rate_model": 0.5641025641025641,
+    "hit_rate_market": 0.5925925925925926,
     "verdict": "Market better calibrated than the model \u2014 CI excludes 0 (the expected finding)."
   }
 }
