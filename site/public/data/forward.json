@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:34:15.132857+00:00",
+  "generated_at": "2026-12-11T00:22:01.025313+00:00",
   "state": "settled",
   "since": "2026-09-20",
   "start_bankroll": 1000.0,
@@ -2397,16 +2397,16 @@
     ]
   },
   "calibration": {
-    "n": 395,
-    "brier_model": 0.5817213945827547,
-    "brier_market": 0.5579468076854956,
-    "brier_diff": 0.02377458689725923,
+    "n": 396,
+    "brier_model": 0.5824063842280033,
+    "brier_market": 0.5580588309636486,
+    "brier_diff": 0.024347553264354588,
     "brier_diff_ci": [
-      0.008704403263375467,
-      0.03923217024767764
+      0.008912137218440797,
+      0.03990129698002956
     ],
-    "hit_rate_model": 0.5468354430379747,
-    "hit_rate_market": 0.5746835443037974,
+    "hit_rate_model": 0.5454545454545454,
+    "hit_rate_market": 0.5757575757575758,
     "verdict": "Market better calibrated than the model \u2014 CI excludes 0 (the expected finding)."
   }
 }
