@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:22:01.025313+00:00",
+  "generated_at": "2026-12-12T00:37:48.609076+00:00",
   "state": "settled",
   "since": "2026-09-20",
   "start_bankroll": 1000.0,
@@ -18,7 +18,7 @@
     "clv_beat_rate": 0.2195945945945946,
     "n_with_clv": 592,
     "n_won": 223,
-    "n_pending": 0,
+    "n_pending": 67,
     "n_void": 2,
     "n_no_odds": 0,
     "clv_books": {
