@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-28T17:56:34.962176+00:00",
+  "generated_at": "2026-12-29T15:51:52.706548+00:00",
   "state": "settled",
   "since": "2026-09-20",
   "start_bankroll": 1000.0,
   "bets": {
-    "n_bets": 712,
-    "total_staked": 7120.0,
-    "profit": -374.79999999999995,
-    "yield": -0.052640449438202244,
+    "n_bets": 727,
+    "total_staked": 7270.0,
+    "profit": -359.1,
+    "yield": -0.04939477303988996,
     "yield_ci": [
-      -0.16124754213483147,
-      0.05760498595505613
+      -0.1530292297111417,
+      0.06636072902338372
     ],
-    "final_bankroll": 625.2000000000003,
+    "final_bankroll": 640.9000000000003,
     "max_drawdown": -0.5164646464646464,
-    "clv_mean": -0.05567258987588736,
-    "clv_beat_rate": 0.21910112359550563,
-    "n_with_clv": 712,
-    "n_won": 268,
-    "n_pending": 15,
+    "clv_mean": -0.056051263710159775,
+    "clv_beat_rate": 0.21595598349381018,
+    "n_with_clv": 727,
+    "n_won": 274,
+    "n_pending": 18,
     "n_void": 2,
     "n_no_odds": 0,
     "clv_books": {
-      "Avg": 712
+      "Avg": 727
     },
-    "verdict": "Yield 95% CI [-0.161, 0.058] straddles 0 \u2014 no evidence of an edge (the expected honest finding).",
+    "verdict": "Yield 95% CI [-0.153, 0.066] straddles 0 \u2014 no evidence of an edge (the expected honest finding).",
     "curve": [
       {
         "date": "2026-09-20",
@@ -2873,20 +2873,80 @@
       {
         "date": "2026-12-21",
         "profit": -374.8
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -341.5
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -351.5
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -344.2
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -354.2
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -364.2
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -329.2
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -339.2
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -325.4
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -335.4
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -345.4
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -355.4
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -365.4
+      },
+      {
+        "date": "2026-12-26",
+        "profit": -354.4
+      },
+      {
+        "date": "2026-12-27",
+        "profit": -349.1
+      },
+      {
+        "date": "2026-12-27",
+        "profit": -359.1
       }
     ]
   },
   "calibration": {
-    "n": 479,
-    "brier_model": 0.582292396520793,
-    "brier_market": 0.560215315720793,
-    "brier_diff": 0.02207708080000003,
+    "n": 489,
+    "brier_model": 0.5839650900468288,
+    "brier_market": 0.5618664654435306,
+    "brier_diff": 0.022098624603298225,
     "brier_diff_ci": [
-      0.008542720811263763,
-      0.036265882599835444
+      0.00872526539777169,
+      0.03570787255259688
     ],
-    "hit_rate_model": 0.5448851774530271,
-    "hit_rate_market": 0.5636743215031316,
+    "hit_rate_model": 0.5460122699386503,
+    "hit_rate_market": 0.5644171779141104,
     "verdict": "Market better calibrated than the model \u2014 CI excludes 0 (the expected finding)."
   }
 }
